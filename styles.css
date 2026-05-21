@@ -1,0 +1,100 @@
+/* Reset */
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body */
+body{
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+}
+
+/* Navbar */
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #222;
+    padding: 15px 50px;
+}
+
+.logo{
+    color: white;
+    font-size: 28px;
+}
+
+.nav ul{
+    list-style: none;
+    display: flex;
+}
+
+.nav ul li{
+    margin-left: 20px;
+}
+
+.nav ul li a{
+    text-decoration: none;
+    color: white;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.nav ul li a:hover,
+.nav ul li a.active{
+    color: #00bcd4;
+}
+
+/* Hero Section */
+.hero{
+    height: 90vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 20px;
+    background: linear-gradient(to right, #00bcd4, #2196f3);
+    color: white;
+}
+
+.hero h2{
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.hero h2 span{
+    color: yellow;
+}
+
+.hero p{
+    font-size: 20px;
+    margin-bottom: 25px;
+}
+
+/* Button */
+.btn{
+    text-decoration: none;
+    background-color: white;
+    color: #2196f3;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 18px;
+    transition: 0.3s;
+}
+
+.btn:hover{
+    background-color: #222;
+    color: white;
+}
+
+/* Footer */
+.footer{
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 15px;
+    font-size: 16px;
+}
